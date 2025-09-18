@@ -321,3 +321,4 @@ Si encuentras algún problema o tienes sugerencias, por favor abre un issue en e
 "# AjedrezTorns1.2" 
 "# AjedrezTorns1.4" 
 "# AjedrezTorns1.8" 
+"# Ajedrez" 
