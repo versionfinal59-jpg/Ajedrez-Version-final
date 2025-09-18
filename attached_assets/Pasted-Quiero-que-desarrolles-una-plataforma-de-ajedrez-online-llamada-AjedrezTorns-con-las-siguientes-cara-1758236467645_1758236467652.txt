@@ -1,0 +1,165 @@
+Quiero que desarrolles una plataforma de ajedrez online llamada AjedrezTorns con las siguientes características y requisitos:
+
+1️⃣ Características Principales
+
+🎮 Modos de Juego:
+
+Clásico - Ajedrez estándar con reloj
+
+Relámpago - Partidas rápidas con tiempo limitado
+
+A ciegas - Entrena tu memoria visual
+
+Torneos - Compite en torneos con múltiples jugadores
+
+Entrenamiento - Mejora con ejercicios tácticos
+
+Puzzle del día - Desafíos diarios
+
+Personalizado - Crea partidas con reglas personalizadas
+
+Contra IA - Diferentes niveles de dificultad
+
+AR - Juega en Realidad Aumentada
+
+🤖 Motores de IA Integrados:
+
+Aperturus - Experto en aperturas
+
+Tactix - Especialista en táctica
+
+Stylo - Analiza tu estilo de juego
+
+Stocky - Motor de ajedrez clásico
+
+Creativo - Movimientos inesperados
+
+Humanoide - Juega como un humano
+
+🌐 Tecnologías Principales:
+
+Frontend: React 18, TypeScript, Tailwind CSS, Three.js, AR.js
+
+Backend: Node.js, Express, Socket.io, JWT
+
+Base de datos: PostgreSQL (Supabase)
+
+IA: Stockfish, TensorFlow.js, OpenAI API
+
+Despliegue: Docker, GitHub Actions, Vercel/Netlify
+
+🛠️ Requisitos Previos:
+
+Node.js 18.x o superior
+
+npm 9.x o superior
+
+PostgreSQL 14+ o cuenta en Supabase
+
+2️⃣ Bots y motor Stockfish
+
+Stockfish será el motor base que controle fuerza y decisiones de todos los bots.
+
+Cada bot debe tener su archivo independiente (.js) y parámetros distintos para simular diferentes estilos de juego.
+
+Los bots deben aparecer en la barra lateral en una sección llamada Bots.
+
+10 estilos de bots:
+
+agresor.js → Ataque rápido, sacrifica material
+
+defensor.js → Juega sólido y defiende posiciones
+
+posicional.js → Controla el centro y evita tácticas arriesgadas
+
+tactix.js → Ama sacrificios y combinaciones tácticas
+
+creativo.js → Jugadas inesperadas y originales
+
+humanoide.js → Comete errores leves y planes realistas
+
+aperturus.js → Experto en aperturas, sigue líneas principales
+
+stocky.js → Stockfish puro, máxima fuerza
+
+stylo.js → Imitador de campeones históricos
+
+llm.js → Explica cada jugada en lenguaje natural como entrenador virtual
+
+Cada bot debe tener configuración de dificultad (fácil, medio, difícil, maestro) ajustando profundidad y tiempo de cálculo de Stockfish.
+
+3️⃣ Modos de juego (55 en total)
+
+Todos los modos deben estar organizados en GameModesList.jsx con categorías y descripciones visibles.
+
+Ritmos clásicos: Clásico 10+0, Clásico 15+10, Blitz 5+0, Blitz 3+0, Bullet 1+0, Bullet 1+1
+Variantes populares: Ajedrez960, King of the Hill, 3-Check, Antichess, Horde, Racing Kings, Crazyhouse, Atomic
+Competitivos: Torneo suizo, Arena, Match al mejor de 3/5/10
+Entrenamiento: Puzzle Rush, Entrenamiento táctico, Finales, Aperturas, Correspondencia (24h)
+Sociales y creativos: Juego por equipos, Cooperativo (2 vs IA), Partida ciega, Tablero invertido, Simultáneas vs IAs, Comentarios en vivo
+Extra / Divertidos: Bullet loco, Rey asesino, Campañas de misiones, Survivor mode
+
+20 modos exclusivos AjedrezTorns:
+Ajedrez invisible, Portal chess, Ajedrez con bombas, Swap chess, Piezas gigantes, Mini-chess 5x5, Random Chess, Rey viajero, Double move, Ajedrez con niebla, Ajedrez espejo, Ajedrez loco-loco, Rey inmortal, Tiempo invertido, Piezas evolutivas, Tablero dinámico, Piezas fusionadas, Rey dual, Invasión alien, Speed chain
+
+4️⃣ Apartado de Examinar / Análisis / Aprendizaje
+
+Tablero interactivo con jugadas cargables y PGN
+
+Evaluación Stockfish en tiempo real
+
+Explicaciones del entrenador virtual
+
+Partidas similares y recomendaciones
+
+Aprendizaje gamificado: Puzzles diarios, misiones, partidas históricas jugables, premios virtuales
+
+5️⃣ Torneos
+
+Crear torneos tipo Lichess/Chess.com: Arena, Suizo, Eliminación
+
+Mostrar lista de torneos: Próximos, En juego, Finalizados
+
+Emparejamiento automático y manual
+
+El creador del torneo puede elegir los emparejamientos
+
+Integrar todos los modos de juego para seleccionar al crear torneo
+
+6️⃣ Usuarios y Login
+
+Login con correo/contraseña y login con Google usando Supabase
+
+Guardar usuarios en tabla users con columnas: id, username, email, google_id, password (encriptada), created_at, achievements, games_played
+
+Recuperación de contraseña
+
+Mantener sesión del usuario (JWT)
+
+Cada cuenta guarda partidas, historial de torneos, análisis y logros
+
+Tabla SQL ejemplo en Supabase:
+
+CREATE TABLE users (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  username text,
+  email text UNIQUE NOT NULL,
+  google_id text,
+  password text,
+  created_at timestamp DEFAULT now(),
+  achievements jsonb,
+  games_played bigint DEFAULT 0
+);
+
+
+Configurar Google OAuth con Client ID y Secret en Authentication → Providers → Google
+
+7️⃣ Pantalla Principal
+
+Estilo moderno y profesional inspirado en Chess.com
+
+Accesos a jugar, torneos, análisis, aprendizaje y bots
+
+Menú lateral con sección Bots y lista de modos de juego
+
+Interfaz para crear torneos y elegir emparejamientos
