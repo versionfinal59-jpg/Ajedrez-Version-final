@@ -1,0 +1,456 @@
+/* Estilos para efectos visuales especiales */
+.visual-effects-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 100;
+  overflow: hidden;
+}
+
+/* Efecto de explosión para modo Atomic */
+.effect-explosion {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.effect-explosion.effect-active {
+  opacity: 1;
+}
+
+.explosion-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,165,0,0.8) 0%, rgba(255,69,0,0.8) 50%, rgba(139,0,0,0) 100%);
+  animation: explosion 0.5s ease-out forwards;
+}
+
+@keyframes explosion {
+  0% {
+    transform: scale(0.1);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+/* Efecto de jaque */
+.effect-check {
+  position: absolute;
+  width: 100px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.effect-check.effect-active {
+  opacity: 1;
+}
+
+.check-inner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 0, 0, 0.7);
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  animation: check 0.8s ease-out forwards;
+}
+
+@keyframes check {
+  0% {
+    transform: scale(0.5) translateY(20px);
+    opacity: 0;
+  }
+  20% {
+    transform: scale(1.1) translateY(0);
+    opacity: 1;
+  }
+  80% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.8) translateY(-20px);
+    opacity: 0;
+  }
+}
+
+/* Efecto de captura */
+.effect-capture {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.effect-capture.effect-active {
+  opacity: 1;
+}
+
+.capture-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(200,200,200,0.5) 50%, rgba(150,150,150,0) 100%);
+  animation: capture 0.4s ease-out forwards;
+}
+
+@keyframes capture {
+  0% {
+    transform: scale(0.1);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+/* Efecto de promoción */
+.effect-promotion {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.effect-promotion.effect-active {
+  opacity: 1;
+}
+
+.promotion-inner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: promotion 1s ease-out forwards;
+}
+
+.promotion-inner span {
+  font-size: 2.5rem;
+  color: gold;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+@keyframes promotion {
+  0% {
+    transform: scale(0.5) translateY(20px);
+    opacity: 0;
+  }
+  20% {
+    transform: scale(1.2) translateY(0);
+    opacity: 1;
+  }
+  80% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.5) translateY(-20px);
+    opacity: 0;
+  }
+}
+
+/* Efecto de niebla para Fog of War */
+.effect-fog {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+.effect-fog.effect-active {
+  opacity: 1;
+}
+
+.fog-cell {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.7);
+  transition: opacity 0.5s ease;
+}
+
+/* Efecto de resaltado */
+.effect-highlight {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.effect-highlight.effect-active {
+  opacity: 1;
+  box-shadow: inset 0 0 15px 5px rgba(255, 215, 0, 0.7);
+  animation: highlight 1.5s ease-in-out infinite;
+}
+
+@keyframes highlight {
+  0%, 100% {
+    box-shadow: inset 0 0 15px 5px rgba(255, 215, 0, 0.7);
+  }
+  50% {
+    box-shadow: inset 0 0 15px 5px rgba(255, 215, 0, 0.3);
+  }
+}
+
+/* Efecto de temporizador */
+.effect-timer {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.effect-timer.effect-active {
+  opacity: 1;
+}
+
+.timer-circle {
+  fill: none;
+  stroke: rgba(255, 0, 0, 0.7);
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 283;
+  stroke-dashoffset: 283;
+  animation: timer 10s linear forwards;
+  transform-origin: center;
+  transform: rotate(-90deg);
+}
+
+@keyframes timer {
+  0% {
+    stroke-dashoffset: 283;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Efecto de jaque mate */
+.effect-checkmate {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+.effect-checkmate.effect-active {
+  opacity: 1;
+}
+
+.checkmate-text {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff3333;
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+  animation: checkmate 1s ease-in-out infinite;
+}
+
+@keyframes checkmate {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* Efecto de tablas */
+.effect-draw {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+.effect-draw.effect-active {
+  opacity: 1;
+}
+
+.draw-text {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #3399ff;
+  text-shadow: 0 0 10px rgba(51, 153, 255, 0.8);
+  animation: draw 1s ease-in-out infinite;
+}
+
+@keyframes draw {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* Efecto para King of the Hill */
+.effect-king-of-the-hill {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  top: 25%;
+  left: 25%;
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+.effect-king-of-the-hill.effect-active {
+  opacity: 1;
+}
+
+.king-of-the-hill-inner {
+  width: 100%;
+  height: 100%;
+  border: 3px dashed gold;
+  box-shadow: inset 0 0 20px rgba(255, 215, 0, 0.5);
+  animation: kingOfTheHill 2s linear infinite;
+}
+
+@keyframes kingOfTheHill {
+  0% {
+    box-shadow: inset 0 0 20px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    box-shadow: inset 0 0 30px rgba(255, 215, 0, 0.7);
+  }
+  100% {
+    box-shadow: inset 0 0 20px rgba(255, 215, 0, 0.3);
+  }
+}
+
+/* Efecto para piezas invisibles */
+.effect-invisible-piece {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.effect-invisible-piece.effect-active {
+  opacity: 1;
+}
+
+.invisible-piece-inner {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(100, 100, 100, 0.2);
+  border-radius: 50%;
+  animation: invisiblePiece 1.5s ease-in-out infinite;
+}
+
+@keyframes invisiblePiece {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+}
+
+/* Efectos de partículas */
+.particle-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 101;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.particle-explosion {
+  background: radial-gradient(circle, #ff9500 0%, #ff5e00 100%);
+}
+
+.particle-capture {
+  background: radial-gradient(circle, #ffffff 0%, #cccccc 100%);
+}
+
+.particle-promotion {
+  background: radial-gradient(circle, #ffdf00 0%, #ffa700 100%);
+}
+
+.particle-check {
+  background: radial-gradient(circle, #ff3333 0%, #cc0000 100%);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .checkmate-text, .draw-text {
+    font-size: 2rem;
+  }
+  
+  .effect-explosion, .effect-capture, .effect-promotion {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .effect-check {
+    width: 80px;
+    height: 30px;
+  }
+  
+  .check-inner {
+    font-size: 1rem;
+  }
+  
+  .promotion-inner span {
+    font-size: 2rem;
+  }
+}

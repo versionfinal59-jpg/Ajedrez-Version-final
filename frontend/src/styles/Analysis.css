@@ -1,0 +1,185 @@
+.analysis-container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.analysis-tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.analysis-tab {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+.analysis-tab.active {
+  border-bottom: 3px solid var(--secondary-color);
+  font-weight: bold;
+}
+
+.analysis-content {
+  display: flex;
+  gap: 20px;
+}
+
+.analysis-main {
+  flex: 3;
+}
+
+.analysis-sidebar {
+  flex: 1;
+  background-color: var(--light-color);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.chessboard-container {
+  margin-bottom: 20px;
+}
+
+.chessboard-placeholder {
+  background-color: #f0d9b5;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.chessboard {
+  width: 400px;
+  height: 400px;
+  margin: 0 auto;
+  background-color: #b58863;
+  border: 2px solid #8b4513;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+.board-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.board-controls button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.analysis-panel {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.evaluation-graph {
+  width: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.graph-container {
+  height: 200px;
+  width: 30px;
+  background-color: #eee;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+}
+
+.graph-bar {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background-color: var(--secondary-color);
+  transition: height 0.3s;
+}
+
+.evaluation-value {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.analysis-details {
+  flex: 1;
+}
+
+.best-move {
+  background-color: var(--secondary-color);
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.coach-explanation, .similar-games, .recommended-study {
+  background-color: var(--light-color);
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.moves-panel {
+  height: 100%;
+}
+
+.moves-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.move-row {
+  display: flex;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.move-number {
+  width: 30px;
+  font-weight: bold;
+}
+
+.move-white, .move-black {
+  flex: 1;
+  padding: 0 5px;
+}
+
+.analysis-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-action {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-action:hover {
+  background-color: var(--dark-color);
+}
+
+.btn-action.primary {
+  background-color: var(--accent-color);
+}

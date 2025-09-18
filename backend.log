@@ -1,0 +1,36 @@
+
+> ajedrez-backend@1.0.0 start
+> node server.js
+
+🚀 Servidor ejecutándose en puerto 3001
+🌐 Frontend: http://localhost:5000
+🔌 Socket.io listo para conexiones
+Error: ENOENT: no such file or directory, stat 'C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\frontend\dist\index.html'
+Error: ENOENT: no such file or directory, stat 'C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\frontend\dist\index.html'
+Error: ENOENT: no such file or directory, stat 'C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\frontend\dist\index.html'
+Error: ENOENT: no such file or directory, stat 'C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\frontend\dist\index.html'
+Error: ENOENT: no such file or directory, stat 'C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\frontend\dist\index.html'
+🚫 CORS blocked origin: http://localhost:3001 - Add to allowedOrigins if needed
+Error: Not allowed by CORS
+    at origin (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\server.js:54:21)
+    at C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handle [as handle_request] (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:280:10)
+    at expressInit (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\middleware\init.js:40:5)
+🚫 CORS blocked origin: http://localhost:3001 - Add to allowedOrigins if needed
+Error: Not allowed by CORS
+    at origin (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\server.js:54:21)
+    at C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handle [as handle_request] (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\router\index.js:280:10)
+    at expressInit (C:\Users\herna\CascadeProjects\AjedrezTorns-ajedrez1.8-codespace\backend\node_modules\express\lib\middleware\init.js:40:5)

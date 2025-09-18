@@ -1,0 +1,56 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #1e2a38;
+  color: white;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 20px 0;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  padding: 0 20px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+}
+
+.logo h2 {
+  margin: 0;
+  color: #3498db;
+  font-size: 1.8rem;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.menu-item:hover {
+  background-color: rgba(52, 152, 219, 0.2);
+}
+
+.menu-item.active {
+  background-color: rgba(52, 152, 219, 0.3);
+  border-left: 4px solid #3498db;
+}
+
+.icon {
+  font-size: 1.5rem;
+  margin-right: 15px;
+  width: 24px;
+  text-align: center;
+}
+
+.label {
+  font-size: 1rem;
+}

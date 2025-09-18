@@ -1,0 +1,49 @@
+
+> ajedrez-frontend@1.0.0 start
+> vite --host 0.0.0.0 --port 5000
+
+▲ [WARNING] Duplicate key "build" in object literal [duplicate-object-key]
+
+    vite.config.js:43:2:
+      43 │   build: {
+         ╵   ~~~~~
+
+  The original key "build" is here:
+
+    vite.config.js:6:2:
+      6 │   build: {
+        ╵   ~~~~~
+
+
+  [32m[1mVITE[22m v4.5.14[39m  [2mready in [0m[1m4206[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.206:[1m5000[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh[22m[2m to show help[22m
+[2m3:26:39 p.m.[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+▲ [WARNING] Duplicate key "build" in object literal [duplicate-object-key]
+
+    vite.config.js:43:2:
+      43 │   build: {
+         ╵   ~~~~~
+
+  The original key "build" is here:
+
+    vite.config.js:6:2:
+      6 │   build: {
+        ╵   ~~~~~
+
+[2m3:26:39 p.m.[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:26:39 p.m.[22m [36m[1m[vite][22m[39m server restarted.
+[2m3:29:27 p.m.[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m3:29:27 p.m.[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m3:29:30 p.m.[22m [36m[1m[vite][22m[39m server restarted.
+[2m3:31:36 p.m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m3:35:59 p.m.[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:35:59 p.m.[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:36:02 p.m.[22m [36m[1m[vite][22m[39m server restarted.
+[2m3:42:45 p.m.[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:42:45 p.m.[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:42:46 p.m.[22m [36m[1m[vite][22m[39m server restarted.
+[2m3:44:40 p.m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Auth/AuthSystem.jsx[22m
+[2m3:45:10 p.m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout/MainLayout.jsx[22m
