@@ -1,0 +1,153 @@
+Hola, quiero que agregues y desarrolles las siguientes funciones a mi proyecto de ajedrez online:
+
+1️⃣ Modos de Juego (55 modos)
+
+Clásico – Ajedrez estándar.
+
+Blitz – Partidas rápidas (3–5 min).
+
+Bullet – Ultra rápido (1 min).
+
+Relámpago – 10 min con incremento.
+
+A ciegas – Sin ver el tablero, solo coordenadas.
+
+Torneo estándar – Eliminación directa.
+
+Torneo suizo – Sistema suizo con varios jugadores.
+
+Puzzle del día – Resolver tácticas diarias.
+
+Entrenamiento táctico – Ejercicios de jaque mate y combinación.
+
+Entrenamiento estratégico – Aperturas y finales.
+
+Ajedrez 960 – Posiciones iniciales aleatorias.
+
+Horda – Blancas vs. muchas piezas negras.
+
+Rey de la colina – Llevar tu rey al centro.
+
+Ataque doble – Capturas obligatorias cada 3 turnos.
+
+Suicidio – El objetivo es perder todas tus piezas.
+
+Anti-ajedrez – Captura todas las piezas del contrario.
+
+King of the Hill Blitz – Rey al centro en 5 min.
+
+Torneo de velocidad – Eliminación por tiempo rápido.
+
+Temático – Aperturas predeterminadas.
+
+Endgame Challenge – Solo finales de torres y peones.
+
+Captura rápida – Cada pieza capturada suma puntos.
+
+Modo espejo – Tablero reflejado.
+
+Rey aislado – Rey sin peones de protección.
+
+Peón rápido – Peones pueden moverse dos casillas siempre.
+
+Modificado 3D – Tablero 3D con cámara frontal y visión interna de piezas.
+
+Simultáneo – Jugar varias partidas al mismo tiempo.
+
+Team Battle – Partidas por equipos.
+
+Tag Team – Turnos alternos entre dos jugadores por bando.
+
+Torneo doble eliminación – Pierde dos veces y queda fuera.
+
+Torneo round-robin – Todos contra todos.
+
+Puzzle cooperativo – Resolver en equipo.
+
+Finales clásicos – Práctica de finales famosos.
+
+Jugadas históricas – Repetir partidas famosas.
+
+Aleatorio total – Cada movimiento aleatorio posible.
+
+Handicap – Una pieza menos al inicio.
+
+Reto de tiempo – Resolver un jaque mate en X movimientos.
+
+Problema diario – Resolver problema en menos de 2 min.
+
+Endgame Blitz – Final rápido contra IA.
+
+Combo táctico – Captura combinaciones obligatorias.
+
+Peones locos – Peones pueden moverse diagonalmente siempre.
+
+Torre saltarina – Torres pueden saltar sobre piezas.
+
+Caballo loco – Caballos pueden moverse como rey una vez.
+
+Doble rey – Cada jugador tiene dos reyes.
+
+Rey escondido – Rey invisible hasta que es atacado.
+
+Defensa imposible – IA pone tácticas difíciles de superar.
+
+Superposiciones – Tablero con capas múltiples.
+
+Torneo personalizado – Emparejamiento según ranking.
+
+Ajedrez fantasía – Piezas con habilidades especiales.
+
+Torneo con bonificación – Puntos extra por mate rápido.
+
+Modo analítico – Jugadas sugeridas por IA.
+
+Entrenamiento mental – Partida con reloj y pistas limitadas.
+
+Rapid Challenge – Partidas de 15 min con incrementos.
+
+Match histórico – Réplica de partidas famosas completas.
+
+Survivor – Pierde una pieza cada 2 turnos.
+
+Torneo libre – Combina cualquier modo anterior.
+
+2️⃣ IAs y nombres
+
+Regulus – Valida reglas, asegura que las jugadas sean legales.
+
+Stratego – Sugiere movimientos estratégicos básicos.
+
+MatchMaker – Controla emparejamientos automáticos por ranking.
+
+Observer – Analiza partidas y detecta errores o mejoras.
+
+Visualis3D – Controla cámara, animación y efectos 3D.
+
+HumanMind – Analiza partidas como un jugador humano y sugiere jugadas.
+
+Stockfish – Controla a todos los bots, ajustando dificultad desde principiante hasta profesional.
+
+3️⃣ Integración de IA por modo
+
+Stockfish → Se usa como bot en todos los modos donde haya jugadores automáticos.
+
+HumanMind + Observer → Modos de entrenamiento, análisis y puzzles.
+
+Visualis3D → Modo 3D y animaciones.
+
+MatchMaker → Partidas automáticas, torneos y emparejamientos personalizados.
+
+Regulus + Stratego → Todas las partidas, asegurando reglas y sugerencias de movimiento.
+
+4️⃣ Detalles especiales del modo 3D
+
+Tablero y piezas en 3D, con cámara frontal.
+
+Posibilidad de ver interior de las piezas (estructura interna de rey, torre, caballo…).
+
+Animaciones fluidas de movimientos y capturas.
+
+Integración con Visualis3D para cámara y efectos.
+
+Compatible con Stockfish para jugar contra bots y HumanMind para análisis.
